@@ -1,7 +1,7 @@
 {
   "best_model": "Gradient Boosting",
-  "rmse": 4.4594,
-  "mae": 2.4253,
+  "rmse": 5.0104,
+  "mae": 2.4685,
   "r2": 0.0,
   "feature_cols": [
     "temp",
@@ -20,24 +20,24 @@
     "is_rush_hour",
     "aqi_change_rate"
   ],
-  "trained_at": "2026-12-31 09:56:53",
+  "trained_at": "2027-01-01 10:26:23",
   "all_results": [
     {
       "model": "Random Forest",
-      "rmse": 4.9263,
-      "mae": 2.3304,
+      "rmse": 5.8412,
+      "mae": 2.4771,
       "r2": 0.0
     },
     {
       "model": "Gradient Boosting",
-      "rmse": 4.4594,
-      "mae": 2.4253,
+      "rmse": 5.0104,
+      "mae": 2.4685,
       "r2": 0.0
     },
     {
       "model": "Ridge Regression",
-      "rmse": 11.2504,
-      "mae": 8.7248,
+      "rmse": 11.7798,
+      "mae": 8.8185,
       "r2": 0.0
     }
   ]
